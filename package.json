@@ -1,0 +1,26 @@
+{
+  "name": "crm-indexeddb-https",
+  "version": "1.0.0",
+  "description": "CRM IndexedDB con certificados digitales SSL/TLS - Taller de Seguridad Informática",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server-dev.js",
+    "generate-cert": "mkdir -p certs && openssl req -x509 -newkey rsa:2048 -keyout certs/key.pem -out certs/cert.pem -days 365 -nodes -subj '/C=EC/ST=Guayaquil/L=Guayaquil/O=Universidad/OU=Seguridad Informatica/CN=localhost'",
+    "verify-cert": "openssl x509 -in certs/cert.pem -text -noout",
+    "test-https": "node test-https.js",
+    "generate-pdf": "node generate-pdf.js"
+  },
+  "keywords": [
+    "crm",
+    "indexeddb",
+    "https",
+    "ssl",
+    "tls",
+    "certificados-digitales"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "pdfkit": "^0.13.0"
+  }
+}
