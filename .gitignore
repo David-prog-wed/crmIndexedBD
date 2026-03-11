@@ -1,0 +1,8 @@
+# Certificados SSL/TLS - NUNCA subir claves privadas
+certs/key.pem
+
+# Dependencias
+node_modules/
+
+# Archivos generados
+*.pdf
